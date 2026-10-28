@@ -1,0 +1,24 @@
+{
+  "name": "fracta",
+  "displayName": "Fracta",
+  "version": "1.0.0",
+  "description": "Plan, update and complete your Fracta tasks and save memos through Fracta's hosted MCP server. Requires a Fracta Pro subscription.",
+  "author": {
+    "name": "ProtoductAI Inc.",
+    "email": "support@protoductai.com"
+  },
+  "homepage": "https://fractalai.net",
+  "repository": "https://github.com/Protoduct-AI/fracta-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "tasks",
+    "todo",
+    "planner",
+    "memos",
+    "productivity",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
