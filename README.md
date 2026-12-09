@@ -1,13 +1,13 @@
 # Fracta plugin
 
-Connects your agent to [Fracta](https://fractalai.net), a personal task and memo app for iPhone, through Fracta's hosted MCP server at `https://mcp.fracta.protoductai.com/mcp`.
+Connects your agent to [Fracta](https://fracta.protoductai.com/en), a personal task and memo app for iPhone, through Fracta's hosted MCP server at `https://mcp.fracta.protoductai.com/mcp`.
 
 This plugin works in Cursor and Grok Bot. It contains one MCP server and one skill (`get-started`). It has no commands, hooks or local code.
 
 ## Requirements
 
 - A Fracta account (the one you use in the Fracta iPhone app).
-- An active Fracta Pro subscription. Accounts without Pro can sign in, but every tool returns a short message saying Pro is required.
+- Fracta Pro, to keep using the tools. Without it, your first 5 actions are free to try (within 7 days of your first use, once per account). Once the 5 actions are used or 7 days have passed, every tool returns a short message saying Fracta Pro is required.
 
 ## Connect
 
@@ -40,9 +40,9 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 
 Fracta only reads and writes your own tasks and memos. It does not access your calendar, email, files or chat history, and it cannot send messages or change other services. If you schedule a task for a future time, Fracta may send a reminder to your own iPhone.
 
-- Privacy policy: https://fractalai.net/privacy
-- Terms: https://fractalai.net/terms
-- Support: https://fractalai.net/support (support@protoductai.com)
+- Privacy policy: https://fracta.protoductai.com/en/privacy
+- Terms: https://fracta.protoductai.com/en/terms
+- Support: https://fracta.protoductai.com/en/support (support@protoductai.com)
 
 ## License
 

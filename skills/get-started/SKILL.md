@@ -17,4 +17,4 @@ Fracta keeps the user's private tasks and memos, the same ones they see in the F
 Rules:
 - Before deleting a task, name the exact task and get the user's explicit confirmation. Never delete several tasks from a vague request.
 - Fracta only reads and writes the user's own tasks and memos. It does not read their calendar, email or files. Do not use it for other people's tasks.
-- If a tool says Fracta Pro is required, tell the user that plainly. Do not suggest purchases or link to plans.
+- Accounts without Fracta Pro get free tries of the AI connection (the first 5 actions, within 7 days of the first use). If a tool says the free tries are over or Fracta Pro is required, tell the user that plainly. Do not suggest purchases or link to plans.
