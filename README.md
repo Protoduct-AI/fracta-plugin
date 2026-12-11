@@ -7,7 +7,7 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 ## Requirements
 
 - A Fracta account (the one you use in the Fracta iPhone app).
-- Fracta Pro, to keep using the tools. Without it, your first 5 actions are free to try (within 7 days of your first use, once per account). Once the 5 actions are used or 7 days have passed, every tool returns a short message saying Fracta Pro is required.
+- Fracta Pro, to keep using the tools. Without it, your first 5 actions are free to try (within 7 days of your first use, once per account). Once the 5 actions are used or 7 days have passed, the task and memo tools return a short message saying Fracta Pro is required. If the server offers `get_access_status`, that tool keeps answering without Fracta Pro: it shows your plan, what is left of the free tries and the connected account, and is not counted against them.
 
 ## Connect
 
